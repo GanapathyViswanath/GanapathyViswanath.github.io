@@ -1,5 +1,3 @@
-# Ganapathy Viswanath
-
 MSc Automotive Engineering with Electric Vehicles, Oxford Brookes University · Calibration Engineer / Lab Supervisor, ISO/IEC 17025-accredited laboratory
 
 [LinkedIn](https://www.linkedin.com/in/ganapathyv/)
